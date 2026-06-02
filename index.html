@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Jamantoc Web Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Libre Baskerville', serif;
+    background:#efefef;
+}
+
+nav{
+    background:#3f6f5c;
+    padding:18px;
+    text-align:right;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#dcdcdc;
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px;
+    flex-wrap:wrap;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profilepic{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.profile h1{
+    color:#3f6f5c;
+    font-size:55px;
+    margin:15px;
+}
+
+.profile p{
+    color:gray;
+    font-size:28px;
+}
+
+.intro{
+    width:550px;
+}
+
+.intro h2{
+    color:#3f6f5c;
+    font-size:80px;
+}
+
+.intro p{
+    font-size:24px;
+    line-height:1.7;
+}
+
+.about{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:80px;
+    flex-wrap:wrap;
+}
+
+.abouttext{
+    width:550px;
+}
+
+.abouttext h2{
+    color:#3f6f5c;
+    font-size:65px;
+}
+
+.abouttext p{
+    font-size:24px;
+    line-height:1.7;
+}
+
+.aboutpic{
+    width:450px;
+    height:280px;
+    border-radius:20px;
+    object-fit:cover;
+}
+
+.flex{
+    display:flex;
+    justify-content:space-around;
+    padding:80px;
+    background:#d8d8d8;
+    flex-wrap:wrap;
+}
+
+.skills,
+.experience{
+    width:450px;
+}
+
+.skills h2,
+.experience h2{
+    color:#3f6f5c;
+    font-size:65px;
+}
+
+.skills ul,
+.experience ul{
+    font-size:24px;
+    line-height:1.9;
+}
+
+.contact{
+    padding-left:80px;
+    padding-right:80px;
+    padding-bottom:60px;
+}
+
+.contact h2{
+    color:#3f6f5c;
+    font-size:65px;
+}
+
+.contactinfo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:20px;
+}
+
+.contactinfo p{
+    font-size:22px;
+    margin:0;
+}
+
+.material-symbols-outlined{
+    font-size:30px;
+    vertical-align:middle;
+    margin-right:10px;
+    color:#3f6f5c;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <a href="">Home</a>
+    <a href="">About Me</a>
+    <a href="">Skills</a>
+    <a href="">Experience</a>
+    <a href="">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="profile">
+
+        <img class="profilepic"
+        src="profile.jpg"
+        alt="Profile Picture">
+
+        <h1>Krizia Kate Jamantoc</h1>
+
+        <p>Web Developer</p>
+
+    </div>
+
+    <div class="intro">
+
+        <h2>Hello!</h2>
+
+        <p>
+            Welcome to my portfolio website. I am a student who is
+            passionate about web development and creating simple,
+            responsive, and user-friendly websites.
+        </p>
+
+        <br>
+
+        <p>
+            I enjoy learning new technologies and improving my skills
+            in designing and developing web pages.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="about">
+
+    <div class="abouttext">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am currently a student interested in web design,
+            front-end development, and technology.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to continue learning and gain experience
+            in creating websites that are both functional and visually appealing.
+        </p>
+
+    </div>
+
+    <div>
+
+        <img class="aboutpic"
+        src="aboutme.jpg"
+        alt="About Me">
+
+    </div>
+
+</div>
+
+<div class="flex">
+
+    <div class="skills">
+
+        <h2>Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Basic JavaScript</li>
+            <li>Responsive Design</li>
+            <li>UI/UX Design</li>
+            <li>Problem Solving</li>
+        </ul>
+
+    </div>
+
+    <div class="experience">
+
+        <h2>Experience</h2>
+
+        <ul>
+            <li>Portfolio Website Projects</li>
+            <li>Responsive Web Design</li>
+            <li>Front-End Development</li>
+            <li>School Projects</li>
+            <li>Team Collaboration</li>
+        </ul>
+
+    </div>
+
+</div>
+
+<div class="contact">
+
+    <h2>Contact</h2>
+
+    <div class="contactinfo">
+
+        <p>
+            <span class="material-symbols-outlined">mail</span>
+            kriziakate@gmail.com
+        </p>
+
+        <p>
+            <span class="material-symbols-outlined">call</span>
+            0919-260-7642
+        </p>
+
+        <p>
+            <span class="material-symbols-outlined">person</span>
+            Krizia Kate Jamantoc
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
